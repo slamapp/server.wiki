@@ -26,7 +26,7 @@ Discusstion의 기본값이며,토론할 내용 공유 목적의 게시판입니
 ex) [With Backend/Ideas] redis 적용 논의
 ```
 
-### 주제 종류
+### 주체/주제 종류
 
 <주체>
 - With Backend : 기본값, 백앤드 논의 사항
