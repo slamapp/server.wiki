@@ -40,3 +40,4 @@ ex) [With Backend/Ideas] redis 적용 논의
 - Issue : 이슈 사항 논의
 - Share : 공부한 내용 또는 지식 공유
 - Ideas : 급하거나 필요하지 않지만, 프로젝트에 필요할 것 같은 내용 공유
+- Infra : 인프랑 관련 내용 공유
