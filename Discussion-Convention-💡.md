@@ -1,4 +1,4 @@
-# convention 종류
+## convention 종류
 
 ### Announcements
 백앤드 공지 사항을 공유할 게시판입니다.
@@ -17,7 +17,7 @@ Discusstion의 기본값이며,토론할 내용 공유 목적의 게시판입니
 
 
 
-# 제목 형식
+## Discussion 제목 형식
 
 ### 기본 형식
 ```
