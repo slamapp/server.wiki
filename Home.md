@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+Welcome to the slam-server wiki!
